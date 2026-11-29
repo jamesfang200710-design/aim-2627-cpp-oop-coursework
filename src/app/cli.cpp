@@ -21,7 +21,7 @@ bool valid_identifier(const std::string& value) {
     return !has_edge_whitespace(value);
 }
 
-}  // namespace
+}
 
 std::string normalize_sku(const std::string& sku) {
     std::string::size_type begin = 0;
@@ -63,4 +63,4 @@ int print_trace(int argc, char** argv) {
     return run();
 }
 
-}  // namespace app
+}

@@ -21,6 +21,6 @@ public:
 
 std::unique_ptr<DispatchPolicy> make_policy(const std::string& name);
 
-}  // namespace dispatch
+}
 
 #endif

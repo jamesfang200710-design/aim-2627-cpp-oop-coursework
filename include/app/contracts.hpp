@@ -7,6 +7,6 @@ namespace app {
 
 inline constexpr const char* version = "AIM OOP CW2 1.0";
 
-}  // namespace app
+}
 
 #endif

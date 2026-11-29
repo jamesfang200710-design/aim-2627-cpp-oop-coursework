@@ -39,6 +39,6 @@ private:
     audit::Trace& trace_;
 };
 
-}  // namespace dispatch
+}
 
 #endif

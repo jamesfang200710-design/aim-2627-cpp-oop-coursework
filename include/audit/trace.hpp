@@ -20,6 +20,6 @@ private:
     std::vector<TraceEvent> events_;
 };
 
-}  // namespace audit
+}
 
 #endif

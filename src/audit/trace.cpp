@@ -14,4 +14,4 @@ void Trace::clear() {
     events_.clear();
 }
 
-}  // namespace audit
+}

@@ -36,6 +36,6 @@ private:
     std::map<std::string, PickStation> stations_;
 };
 
-}  // namespace warehouse
+}
 
 #endif

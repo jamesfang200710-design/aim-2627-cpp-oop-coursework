@@ -70,7 +70,7 @@ private:
     std::map<std::string, std::string> orders_;
 };
 
-}  // namespace debug
+}
 
 int main() {
     debug::LegacyDispatcher dispatcher({{"S1", 3}, {"S2", 5}});

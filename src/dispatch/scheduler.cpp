@@ -27,7 +27,7 @@ DispatchDecision reject(const warehouse::Order& order,
     return DispatchDecision{false, order.id, "", reason};
 }
 
-}  // namespace
+}
 
 Scheduler::Scheduler(warehouse::Inventory& inventory,
                      std::unique_ptr<DispatchPolicy> policy,
@@ -89,4 +89,4 @@ const audit::Trace& Scheduler::trace() const {
     return trace_;
 }
 
-}  // namespace dispatch
+}

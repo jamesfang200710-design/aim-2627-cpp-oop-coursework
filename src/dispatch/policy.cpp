@@ -21,7 +21,7 @@ public:
         const std::vector<warehouse::PickStation>& candidates) const override;
 };
 
-}  // namespace
+}
 
 std::unique_ptr<DispatchPolicy> make_policy(const std::string& name) {
     if (name == "priority") {
@@ -63,4 +63,4 @@ std::optional<std::string> StockPolicy::select(
     return best->id;
 }
 
-}  // namespace dispatch
+}

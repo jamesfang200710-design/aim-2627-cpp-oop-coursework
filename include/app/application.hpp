@@ -6,6 +6,6 @@ namespace app {
 int run();
 int print_trace(int argc, char** argv);
 
-}  // namespace app
+}
 
 #endif

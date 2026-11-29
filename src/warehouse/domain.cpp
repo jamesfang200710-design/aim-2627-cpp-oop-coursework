@@ -15,7 +15,7 @@ bool has_edge_whitespace(const std::string& value) {
     return std::isspace(first) != 0 || std::isspace(last) != 0;
 }
 
-}  // namespace
+}
 
 void Inventory::add_station(const std::string& station_id, int stock) {
     if (has_edge_whitespace(station_id)) {
@@ -101,4 +101,4 @@ bool Inventory::finish(const std::string& station_id,
     return true;
 }
 
-}  // namespace warehouse
+}
